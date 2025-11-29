@@ -1,0 +1,95 @@
+// _variables.scss
+
+@import url("https://fonts.googleapis.com/css?family=Nunito:400,600,700,900");
+@font-face {
+  font-family: "Cerebri Sans,sans-serif";
+  src: url("../fonts/cerebrisans-light.eot");
+  src: local("Cerebri-sans Light"), url("../fonts/cerebrisans-light.woff") format("woff");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Cerebri Sans,sans-serif";
+  src: url("../fonts/cerebrisans-regular.eot");
+  src: local("Cerebri-sans Regular"), url("../fonts/cerebrisans-regular.woff") format("woff");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Cerebri Sans,sans-serif";
+  src: url("../fonts/cerebrisans-medium.eot");
+  src: local("Cerebri-sans Medium"), url("../fonts/cerebrisans-medium.woff") format("woff");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Cerebri Sans,sans-serif";
+  src: url("../fonts/cerebrisans-semibold.eot");
+  src: local("Cerebri-sans Semibold"), url("../fonts/cerebrisans-semibold.woff") format("woff");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Cerebri Sans,sans-serif";
+  src: url("../fonts/cerebrisans-bold.eot");
+  src: local("Cerebri-sans Bold"), url("../fonts/cerebrisans-bold.woff") format("woff");
+  font-weight: 700;
+}
+
+// ==================== COULEURS PRINCIPALES ====================
+$dark: #000000;                  // texte foncé
+$custom: #1E90FF;                // bleu principal (DodgerBlue)
+$custom-hover: #00BFFF;          // bleu clair pour hover (DeepSkyBlue)
+$white: #ffffff;                  // texte sur fond coloré
+$blue: #3498DB;                   // bleu secondaire
+$muted: #7F8C8D;                  // texte secondaire/gris
+$light: #f8f9fa;                  // fond clair
+$border-color: #e9ecef;          // couleur des bordures
+
+// Dégradés
+$gradient: linear-gradient(to right, #1E90FF, #00BFFF);
+$gradient-hover: linear-gradient(to right, #00BFFF, #1E90FF);
+$gradient-vertical: linear-gradient(to bottom, #1E90FF, #00BFFF);
+
+// Couleurs supplémentaires pour cohérence
+$primary: $custom;               // alias pour bootstrap
+$secondary: $muted;              // alias pour bootstrap
+$success: #27ae60;               // vert pour succès
+$danger: #e74c3c;                // rouge pour erreurs
+$warning: #f39c12;               // orange pour alertes
+$info: $blue;                    // info en bleu
+
+// ==================== TYPOGRAPHIE ====================
+$font-family: "Nunito", sans-serif;
+$font-family-secondary: "Cerebri Sans,sans-serif";
+$font-size-base: 15px;
+$fw-normal: 500;
+$line-height-base: 1.6;
+
+// ==================== VARIABLES GLOBALES ====================
+$h-100vh: 100vh;
+$z-index: 2;
+$border-radius: 8px;
+$border-radius-lg: 12px;
+$box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+$box-shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+// ==================== BREAKPOINTS ====================
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px
+);
+
+// ==================== ESPACEMENTS ====================
+$spacer: 1rem;
+$spacers: (
+  0: 0,
+  1: $spacer * 0.25,
+  2: $spacer * 0.5,
+  3: $spacer,
+  4: $spacer * 1.5,
+  5: $spacer * 3,
+);

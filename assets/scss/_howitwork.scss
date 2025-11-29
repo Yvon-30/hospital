@@ -1,0 +1,88 @@
+// howitwork.scss
+
+.hit_box {
+    z-index: 10;
+    position: relative;
+    background: $white;
+    border-radius: $border-radius;
+    transition: all 0.3s ease;
+    
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: $box-shadow-lg;
+    }
+    
+    .hit_icon {
+        font-size: 46px;
+        color: $custom; // Icône en bleu (pas de fond)
+    }
+    
+    .hit_number {
+        h1 {
+            position: absolute;
+            top: 50%;
+            left: 0px;
+            font-size: 80px;
+            z-index: -1;
+            color: rgba($custom, 0.05);
+            right: 0px;
+            transform: translateY(-50%);
+        }
+    }
+}
+
+.working_icons_left,
+.working_icons_right {
+    i {
+        font-size: 22px;
+        position: absolute;
+        background: $gradient;
+        height: 40px;
+        width: 40px;
+        line-height: 40px;
+        border-radius: 50%;
+        z-index: 9;
+        margin-top: 122px;
+        color: $white !important; // Icône en blanc sur fond bleu
+    }
+}
+
+.video_hit {
+    .hit_video_icon {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        margin-left: -40px;
+        transform: translateY(-50%);
+        outline: none !important;
+        width: 65px;
+        height: 65px;
+        padding-left: 2px;
+        border-radius: 50%;
+        z-index: 4;
+        background: $custom;
+        display: inline-block;
+        cursor: pointer;
+        text-align: center;
+        color: $white !important; // Icône play en blanc
+        font-size: 35px;
+        line-height: 65px;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: $custom-hover;
+            transform: translateY(-50%) scale(1.1);
+        }
+    }
+}
+.working_icons_left {
+    i {
+        left: 64%;
+    }
+}
+
+.working_icons_right {
+    i {
+        left: 32%;
+    }
+}

@@ -1,0 +1,56 @@
+// footer.scss
+
+.footer {
+    background-color: $dark;
+    
+    .footer_detail {
+        .footer_logo {
+            background: $gradient;
+            color: $white;
+            display: inline-block;
+            height: 65px;
+            width: 65px;
+            line-height: 65px;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 24px;
+        }
+        
+        .footer_desc {
+            color: rgba($white, 0.6);
+            max-width: 380px;
+            line-height: 1.8;
+        }
+        
+        .fot_div {
+            height: 1px;
+            background-color: rgba($white, 0.1);
+            width: 100%;
+            margin: 30px 0px;
+        }
+        
+        .fot_social .social-icon {
+            border-radius: 50%;
+            background-color: rgba($white, 0.05);
+            transition: all 0.3s ease;
+            width: 38px;
+            color: rgba($white, 0.6);
+            height: 38px;
+            display: block;
+            font-size: 18px;
+            line-height: 38px;
+            text-align: center;
+            
+            &:hover {
+                color: $white !important;
+                background: $gradient;
+                transform: translateY(-3px);
+            }
+        }
+        
+        .copy-right {
+            color: rgba($white, 0.5);
+            font-size: 14px;
+        }
+    }
+}

@@ -1,0 +1,354 @@
+// responsive.scss
+
+@media (max-width: 2560px) {
+    .home-bg {
+        .curv-img {
+            bottom: -5px;
+        }       
+    }
+}
+
+@media (max-width: 991px) and (min-width: 200px) {
+    .working_icons_left,
+    .working_icons_right {
+        i {
+            display: none;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .custom-nav {
+        margin-top: 0px;
+        padding: 10px 0px !important;
+        background-color: $white !important;
+        
+        > .container {
+            width: 90%;
+        }
+        
+        .navbar-nav {
+            margin-top: 0px;
+            
+            li a {
+                margin: 0 0px;
+                padding: 6px 0;
+                color: $dark !important;
+                font-weight: 500;
+                
+                &:hover {
+                    color: $custom !important;
+                }
+            }
+            
+            li {
+                &.active a {
+                    color: $custom !important;
+                }
+            }
+        }
+        
+        .logo {
+            padding-top: 0px;
+            
+            .logo-light {
+                display: none;
+            }
+            
+            .logo-dark {
+                display: inline-block !important;
+            }
+        }
+        
+        .sign_btn {
+            background-color: $gradient !important;
+            color: $white !important;
+            display: inline-block;
+            margin: 5px 0;
+            
+            &:hover {
+                background: $gradient-hover !important;
+            }
+        }
+        
+        .log_btn {
+            background-color: transparent;
+            color: $dark !important;
+            border: 1px solid $custom !important;
+            display: inline-block;
+            margin: 5px 0;
+            
+            &:hover {
+                background-color: $custom !important;
+                color: $white !important;
+            }
+        }
+        
+        .navbar-toggler {
+            color: $dark !important;
+            border: none;
+        }
+    }
+
+    .home-bg {
+        padding: 140px 0 0;
+        
+        .home-table {
+            .home-table-center {
+                .header_title {
+                    font-size: 30px;
+                    line-height: 1.2;
+                    color: $white;
+                }
+                
+                .header_subtitle {
+                    font-size: 14px !important;
+                    line-height: 1.8;
+                    color: rgba($white, 0.8) !important;
+                }
+                
+                .header_btn span {
+                    display: block;
+                    margin: 10px 0;
+                }
+                
+                .btn-custom {
+                    margin: 5px 0;
+                }
+            }
+        }
+    }
+
+    .h-100vh {
+        height: auto;
+        padding: 125px 0 130px 0;
+    }
+
+    .home_clip {
+        clip-path: none;
+    }
+
+    .home-bg-img {
+        padding: 140px 0 0;
+    }
+
+    .home_side_img {
+        padding: 110px 0px 84px;
+    }
+
+    .home-table {
+        .home-table-center {
+            .account_box {
+                padding: 30px 20px;
+                margin: 0 15px;
+                
+                h5 {
+                    font-size: 18px;
+                    color: $white;
+                }
+                
+                .form-control {
+                    background-color: rgba($white, 0.1);
+                    color: $white;
+                    
+                    &::placeholder {
+                        color: rgba($white, 0.6);
+                    }
+                }
+            }
+        }
+    }
+
+    .counter_bg {
+        .sof_count {
+            font-size: 58px;
+            letter-spacing: 10px;
+            background: linear-gradient(135deg, $white, rgba($white, 0.8));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    }
+
+    .section_title {
+        h3 {
+            font-size: 22px;
+            color: $dark;
+        }
+        
+        .section_subtitle {
+            line-height: 1.6;
+            color: $muted;
+        }
+    }
+
+    .price_box {
+        padding: 30px 20px;
+        margin-bottom: 20px;
+        
+        .text-end {
+            text-align: left !important;
+        }
+        
+        &.active {
+            transform: none;
+            
+            .lable {
+                top: 15px;
+                right: -70px;
+            }
+        }
+        
+        .price_name {
+            background: $gradient;
+            color: $white;
+        }
+        
+        .plan_price h1 {
+            font-size: 42px;
+            color: $dark;
+            
+            sub {
+                color: $muted;
+            }
+        }
+    }
+    
+    .hide_phone {
+        display: none;
+    }
+    
+    // Styles supplémentaires pour une meilleure expérience mobile
+    .about_boxes {
+        margin-bottom: 20px;
+        
+        &:hover {
+            transform: translateY(-5px);
+        }
+    }
+    
+    .features_one {
+        margin-bottom: 30px;
+        max-width: 100%;
+        
+        .features_icon {
+            margin-bottom: 15px;
+        }
+    }
+    
+    .testi_boxes {
+        margin: 0 5px;
+        padding: 20px 15px;
+    }
+    
+    .contact_form {
+        margin: 0 15px;
+        padding: 20px;
+        
+        .form-group {
+            margin-bottom: 1rem;
+        }
+    }
+    
+    .footer {
+        .footer_detail {
+            .footer_logo {
+                height: 55px;
+                width: 55px;
+                line-height: 55px;
+                font-size: 20px;
+            }
+            
+            .footer_desc {
+                font-size: 14px;
+            }
+        }
+    }
+    
+    .btn-custom,
+    .btn-gradient {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .header_title {
+        font-size: 26px !important;
+    }
+    
+    .small_title p {
+        font-size: 14px;
+        padding: 3px 12px;
+    }
+    
+    .section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+    
+    .counter_bg .sof_count {
+        font-size: 42px;
+        letter-spacing: 5px;
+    }
+    
+    .price_box {
+        padding: 20px 15px;
+        
+        .plan_price h1 {
+            font-size: 36px;
+        }
+    }
+    
+    .logo_img {
+        margin-bottom: 20px;
+    }
+    
+    .subcribe-newslatter form {
+        input {
+            padding-right: 20px;
+        }
+        
+        button {
+            position: relative;
+            top: 0;
+            right: 0;
+            width: 100%;
+            margin-top: 10px;
+        }
+    }
+    
+    .back_top {
+        bottom: 10px;
+        right: 10px;
+        height: 30px;
+        width: 30px;
+        
+        i {
+            line-height: 30px;
+            font-size: 16px;
+        }
+    }
+}
+
+@media (max-width: 375px) {
+    .home-bg {
+        padding: 120px 0 0;
+    }
+    
+    .header_title {
+        font-size: 24px !important;
+    }
+    
+    .counter_bg .sof_count {
+        font-size: 36px;
+        letter-spacing: 3px;
+    }
+    
+    .price_box {
+        &.active .lable {
+            top: 10px;
+            right: -75px;
+        }
+    }
+}

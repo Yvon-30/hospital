@@ -1,0 +1,75 @@
+// pricing.scss
+
+.price_box {
+    box-shadow: $box-shadow;
+    position: relative;
+    overflow: hidden;
+    padding: 40px 30px;
+    border-radius: $border-radius-lg;
+    background: $white;
+    transition: all 0.3s ease;
+    border: 1px solid $border-color;
+    
+    &:hover {
+        transform: translateY(-10px);
+        box-shadow: $box-shadow-lg;
+    }
+    
+    &.active {
+        border-color: $custom;
+        transform: scale(1.05);
+        
+        .lable {
+            background: $custom;
+            padding: 6px 0;
+            text-align: center;
+            width: 200px;
+            position: absolute;
+            top: 20px;
+            right: -65px;
+            transform: rotate(45deg);
+            
+            h6 {
+                color: $white;
+                font-size: 12px;
+                font-weight: 600;
+            }
+        }
+    }
+    
+    .price_name {
+        background: $gradient;
+        border-radius: 30px;
+        padding: 6px 18px;
+        font-size: 14px;
+        display: inline-block;
+        color: $white;
+        font-weight: 600;
+    }
+    
+    .plan_price {
+        border-bottom: 1px solid $border-color;
+        padding-bottom: 20px;
+        
+        h1 {
+            font-size: 54px;
+            color: $dark;
+            font-weight: 700;
+            
+            sub {
+                font-size: 14px;
+                color: $muted;
+                font-weight: normal;
+            }
+        }
+    }
+    
+    .price_features {
+        p {
+            i {
+                color: $custom;
+                margin-right: 8px;
+            }
+        }
+    }
+}

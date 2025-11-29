@@ -1,0 +1,48 @@
+// clients.scss
+
+.testi_boxes {
+    padding: 30px 20px;
+    margin: 0px 15px;
+    border: 1px dashed rgba($custom, 0.2);
+    border-radius: $border-radius-lg;
+    background: $white;
+    transition: all 0.3s ease;
+    
+    &:hover {
+        border-color: $custom;
+        transform: translateY(-5px);
+        box-shadow: $box-shadow-lg;
+    }
+    
+    .bus_testi_icon i {
+        font-size: 26px;
+        line-height: 50px;
+        color: $white !important; // Icône en blanc sur fond bleu
+        text-align: center;
+        background: $gradient;
+        height: 50px;
+        display: inline-block;
+        border-radius: 50%;
+        width: 50px;
+    }
+    
+    .client_user {
+        font-size: 14px;
+        position: relative;
+        top: -5px;
+        color: $muted;
+    }
+    
+    .client_star {
+        line-height: 0px;
+        
+        .mdi-star {
+            color: $custom !important;
+        }
+    }
+    
+    .client_name {
+        font-size: 16px;
+        color: $dark;
+    }
+}

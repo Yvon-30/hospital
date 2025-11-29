@@ -1,0 +1,19 @@
+// counter.scss
+
+.counter_bg {
+	background-image: url(../images/counter_bg.jpg);
+    background: $gradient-vertical;
+    background-position: center center;
+    background-size: cover;
+    position: relative;
+    
+    .sof_count {
+        font-size: 100px;
+        letter-spacing: 18px;
+        background: linear-gradient(135deg, $white, rgba($white, 0.8));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-weight: 800;
+    }
+}

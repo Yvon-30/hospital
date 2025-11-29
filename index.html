@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="MediGest Bénin - Logiciel de Gestion Hospitalière Complète adapté aux établissements de santé béninois" />
+        <meta name="keywords" content="logiciel hospitalier Bénin, gestion hospitalière, santé Bénin, patients, gestion médicale, EMR, DPI, logiciel santé Bénin" />
+        <meta name="author" content="MediGest Bénin" />
+
+        <!-- Site Title -->
+        <title>MediGest Bénin - Logiciel de Gestion Hospitalière</title>
+
+        <!-- Site favicon -->
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%231e90ff'>MG</text></svg>">
+        <!-- Bootstrap core CSS -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" type="text/css">
+
+        <!-- MFP Css -->
+        <link rel="stylesheet" href="assets/css/magnific-popup.css">
+
+        <!-- Material Icon -->
+        <link rel="stylesheet" type="text/css" href="assets/css/materialdesignicons.min.css" />
+
+        <!-- Pe7 Icon -->
+        <link rel="stylesheet" type="text/css" href="assets/css/pe-icon-7.css">
+
+        <!-- Owl Slider -->
+        <link rel="stylesheet" href="assets/css/owl.carousel.css" />
+        <link rel="stylesheet" href="assets/css/owl.theme.css" />
+        <link rel="stylesheet" href="assets/css/owl.transitions.css" />
+
+        <!-- Custom  Css -->
+        <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+
+    </head>    
+    <body>
+
+        <!-- loader -->
+        <div class="loader-wrapper">
+            <div class="loader"></div>
+        </div>
+
+        <!--Navbar Start-->
+        <nav class="navbar navbar-expand-lg fixed-top custom-nav sticky">
+            <div class="container">
+                <!-- LOGO -->
+                <a class="logo navbar-brand" href="index.html">
+                    <h2 class="footer_logo mb-0">MG BENIN</h2>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="mdi mdi-menu"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <ul class="navbar-nav mx-auto navbar-center" id="mySidenav">
+                        <li class="nav-item active">
+                            <a href="#home" class="nav-link"><i class="mdi mdi-home-outline"></i> Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#services" class="nav-link"><i class="mdi mdi-heart-pulse"></i> Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#features" class="nav-link"><i class="mdi mdi-google-circles-extended"></i> Fonctionnalités</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#client" class="nav-link"><i class="mdi mdi-message-text"></i> Témoignages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#price" class="nav-link"><i class="mdi mdi-creation"></i> Tarifs</a>
+                        </li>
+                        <li class="nav-item me-3">
+                            <a href="#demo" class="nav-link"><i class="mdi mdi-monitor"></i> Démo</a>
+                        </li>
+                    </ul>
+                    <div class="hide_phone">
+                        <a href="login.html" class="btn btn-sm log_btn">Connexion</a>
+                        <a href="signup.html" class="btn btn-sm sign_btn btn-rounded navbar-btn">Essai Gratuit</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- Navbar End -->
+
+        <!--Start Home-->
+        <section class="home-bg home_side_img" id="home">
+            <div class="bg-overlay-home" style="background-image: url(assets/images/animation.png);"></div>
+            <div class="container">
+                <div class="row vertical-content">
+                    <div class="col-lg-6">
+                        <div class="text-white mt-3">
+                            <div class="small_title">
+                                <p class="mb-0 text-uppercase">M<span class="text-custom">e</span>diGest Bénin</p>
+                            </div>
+                            <h1 class="header_title mx-auto mt-4 mb-0 fw-normal"> Optimisez Votre Établissement <span class="fw-bold">Médical au Bénin</span></h1>
+                            <p class="header_subtitle pt-4 mb-0 pb-2 text-white">Solution complète de gestion hospitalière adaptée aux besoins spécifiques des établissements de santé béninois : patients, rendez-vous, dossiers médicaux, facturation et ressources humaines.</p>
+                            <div class="header_btn mt-3">
+                                <a href="javascript:void(0)" class="btn btn-custom me-3">Démo Gratuite</a>
+                                <span class="me-3">ou</span>
+                                <a href="javascript:void(0)" class="me-3 text-white learn_more"><u>Télécharger l'Essai</u></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="mt-3">
+                            <img src="assets/images/home-sass.png" alt="Interface MediGest" class="img-fluid mx-auto d-block">
+                        </div>                                
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--End Home-->
+
+        <!-- Start About -->
+        <section class="section mt-5" id="services">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="about_boxes mt-3 text-center rounded p-4">
+                            <div class="about_icon">
+                                <i class="mdi mdi-account-group text-custom"></i>
+                            </div>
+                            <div class="about_content mt-4">
+                                <h5 class="fw-bold">Gestion des Patients</h5>
+                                <p class="text-muted mb-0 mt-3">Dossiers patients complets adaptés au contexte béninois, historique médical, rendez-vous et suivi des traitements en temps réel.</p>
+                                <div class="mt-3 about_btn">
+                                    <a href="javascript:void(0)"><i class="mdi mdi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="about_boxes active mt-3 text-center rounded p-4">
+                            <div class="about_icon">
+                                <i class="mdi mdi-medical-bag text-custom"></i>
+                            </div>
+                            <div class="about_content mt-4">
+                                <h5 class="fw-bold">Dossiers Médicaux</h5>
+                                <p class="text-muted mb-0 mt-3">DPI électronique sécurisé conforme aux normes béninoises, archivage et partage contrôlé des données médicales.</p>
+                                <div class="mt-3 about_btn">
+                                    <a href="javascript:void(0)"><i class="mdi mdi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="about_boxes mt-3 text-center rounded p-4">
+                            <div class="about_icon">
+                            <i class="mdi mdi-chart-areaspline text-custom"></i>
+                        </div>
+                            <div class="about_content mt-4">
+                                <h5 class="fw-bold">Analytique & Rapports</h5>
+                                <p class="text-muted mb-0 mt-3">Tableaux de bord personnalisables pour le système de santé béninois, statistiques d'occupation et indicateurs de performance.</p>
+                                <div class="mt-3 about_btn">
+                                    <a href="javascript:void(0)"><i class="mdi mdi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End About -->
+
+        <!-- Start Features -->
+        <section class="section bg-light" id="features">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section_title text-center">
+                            <div class="section_title_icon">
+                                <i class="mdi mdi-google-circles-extended"></i>
+                            </div>
+                            <h3 class="mt-3 text-capitalize fw-bold">Fonctionnalités Principales</h3>
+                            <p class="text-muted section_subtitle mx-auto">Découvrez comment MediGest Bénin transforme la gestion de votre établissement de santé avec des outils puissants adaptés au contexte local.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-5 vertical-content">
+                    <div class="col-lg-6">
+                        <div class="text-center features_img mt-3">
+                            <img src="assets/images/features-1.png" alt="Gestion des patients" class="img-fluid mx-auto d-block">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="features_one mt-3">
+                            <div class="features_icon text-custom bg-gradient">
+                                <i class="mdi mdi-lock-outline"></i>
+                            </div>
+                            <div class="features_detail mt-4">
+                                <h6 class="text-muted text-uppercase fw-bold">Sécurité</h6>
+                                <h4 class="fw-bold">Données Médicales Sécurisées</h4>
+                                <div class="features_border mt-3 mb-2"></div>
+                                <p class="text-muted mt-3 features_desc">Cryptage des données médicales conforme aux exigences béninoises, accès contrôlé par rôles, audit trail complet.</p>
+                                <div class="features_more">
+                                    <div class="fea_border_more"></div> <a href="javascript:void(0)" class="fw-bold fea_read_more text-custom text-uppercase">En savoir plus</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3 vertical-content">
+                    <div class="col-lg-6">
+                        <div class="features_one mt-3">
+                            <div class="features_icon text-custom bg-gradient">
+                                <i class="mdi mdi-calendar-text"></i>
+                            </div>
+                            <div class="features_detail mt-4">
+                                <h6 class="text-muted text-uppercase fw-bold">Planning</h6>
+                                <h4 class="fw-bold">Gestion des Rendez-vous</h4>
+                                <div class="features_list mt-3">
+                                    <p class="text-muted mb-2"><span></span> Planning médical optimisé pour les réalités béninoises</p>
+                                    <p class="text-muted mb-2"><span></span> Alertes et rappels automatiques par SMS</p>
+                                    <p class="text-muted mb-2"><span></span> Gestion des salles et ressources adaptée</p>
+                                    <p class="text-muted mb-2"><span></span> Statistiques de fréquentation locales</p>
+                                </div>
+                                <div class="features_more pt-2">
+                                    <div class="fea_border_more"></div> <a href="javascript:void(0)" class="fw-bold fea_read_more text-custom text-uppercase">En savoir plus</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="text-center features_img mt-3">
+                            <img src="assets/images/features-2.png" alt="Gestion des rendez-vous" class="img-fluid mx-auto d-block">
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3 vertical-content">
+                    <div class="col-lg-6">
+                        <div class="text-center features_img mt-3">
+                            <img src="assets/images/features-3.png" alt="Facturation médicale" class="img-fluid mx-auto d-block">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="features_one mt-3">
+                            <div class="features_icon text-custom bg-gradient">
+                                <i class="mdi mdi-cash-multiple"></i>
+                            </div>
+                            <div class="features_detail mt-4">
+                                <h6 class="text-muted text-uppercase fw-bold">Facturation</h6>
+                                <h4 class="fw-bold">Gestion Financière Complète</h4>
+                                <div class="features_border mt-3 mb-2"></div>
+                                <p class="text-muted mt-3 features_desc">Facturation adaptée au système de santé béninois, gestion des assurances locales, suivi des impayés et rapports financiers détaillés.</p>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <div class="text-center mt-3">
+                                            <div class="in_features text-custom">
+                                                <i class="mdi mdi-file-document h1"></i>
+                                            </div>
+                                            <div class="mt-2">
+                                                <p class="text-muted mb-0">Facturation adaptée au Bénin</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="text-center mt-3">
+                                            <div class="in_features text-custom">
+                                                <i class="mdi mdi-chart-line h1"></i>
+                                            </div>
+                                            <div class="mt-2">
+                                                <p class="text-muted mb-0">Analyses Financières</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="features_more mt-3">
+                                    <div class="fea_border_more"></div> <a href="javascript:void(0)" class="fw-bold fea_read_more text-custom text-uppercase">En savoir plus</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Features -->
+
+        <!-- Start How It Work -->
+        <section class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section_title text-center">
+                            <div class="section_title_icon">
+                                <i class="mdi mdi-chart-bubble"></i>
+                            </div>
+                            <h3 class="mt-3 text-capitalize fw-bold">Comment ça marche ?</h3>
+                            <p class="text-muted section_subtitle mx-auto">Une mise en place simple et rapide pour transformer votre gestion hospitalière au Bénin en quelques étapes seulement.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="text-center text-custom working_icons_left mt-3">
+                            <i class="mdi mdi-chevron-double-right"></i>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="text-center text-custom working_icons_right mt-3">
+                            <i class="mdi mdi-chevron-double-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-lg-3">
+                	<div class="col-lg-4 col-md-4 col-sm-12">
+                		<div class="text-center position-relative hit_box mt-3 p-4">
+                			<div class="hit_number">
+                				<h1>1.</h1>
+                			</div>
+                			<div class="hit_icon text-custom">
+                				<i class="pe-7s-note2"></i>
+                			</div>
+                			<div class="hit_content mt-2">
+                                <h5 class="fw-bold">Installation & Configuration</h5>
+                                <p class="mt-3 text-muted mb-0">Installation rapide et paramétrage selon les besoins spécifiques des établissements béninois</p>
+                            </div> 
+                		</div>
+                	</div>
+                	<div class="col-lg-4 col-md-4 col-sm-12">
+                		<div class="text-center position-relative hit_box mt-3 p-4">
+                			<div class="hit_number">
+                				<h1>2.</h1>
+                			</div>
+                			<div class="hit_icon text-custom">
+                				<i class="pe-7s-users"></i>
+                			</div>
+                			<div class="hit_content mt-2">
+                                <h5 class="fw-bold">Formation de l'Équipe</h5>
+                                <p class="mt-3 text-muted mb-0">Formation complète de votre personnel médical et administratif par nos experts locaux</p>
+                            </div> 
+                		</div>
+                	</div>
+                	<div class="col-lg-4 col-md-4 col-sm-12">
+                		<div class="text-center position-relative hit_box mt-3 p-4">
+                			<div class="hit_number">
+                				<h1>3.</h1>
+                			</div>
+                			<div class="hit_icon text-custom">
+                				<i class="pe-7s-rocket"></i>
+                			</div>
+                			<div class="hit_content mt-2">
+                                <h5 class="fw-bold">Mise en Production</h5>
+                                <p class="mt-3 text-muted mb-0">Lancement et accompagnement durant les premières semaines par notre équipe béninoise</p>
+                            </div> 
+                		</div>
+                	</div>
+                </div>
+                <!-- Section vidéo supprimée -->
+            </div>
+        </section>
+        <!-- End How It Work -->
+
+        <!-- Start Counter -->
+        <section class="section counter_bg">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section_title text-center">
+                            <div class="section_title_icon">
+                                <i class="mdi mdi-hospital-building"></i>
+                            </div>
+                            <h3 class="mt-3 text-capitalize fw-bold">Des établissements béninois nous font confiance</h3>
+                            <p class="text-muted section_subtitle mx-auto">Rejoignez les établissements de santé béninois qui ont transformé leur gestion avec MediGest.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-5" id="counter">
+                    <div class="col-lg-12">
+                        <div class="text-center mt-3">
+                            <h1 class="fw-bold sof_count display-1" data-count="47">0</h1>
+                            <p class="text-muted mt-3 h4">Établissements équipés au Bénin</p>
+                            <p class="text-muted mt-2">Et plus de 1 500 utilisateurs satisfaits dans tout le Bénin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Counter -->
+
+        <!-- Start Screenshot -->
+        <section class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section_title text-center">
+                            <div class="section_title_icon">
+                                <i class="mdi mdi-fingerprint"></i>
+                            </div>
+                            <h3 class="mt-3 text-capitalize fw-bold">Captures d'écran</h3>
+                            <p class="text-muted section_subtitle mx-auto">Découvrez l'interface intuitive et moderne de MediGest Bénin à travers ces captures d'écran.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="mt-3 screenshot_box bg-light p-3">
+                            <a href="images/screenshot/1.jpg" class="img-zoom">
+                                <img src="assets/images/screenshot/1.jpg" alt="Tableau de bord" class="img-fluid mx-auto d-block">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="mt-3 screenshot_box bg-light p-3">
+                            <a href="images/screenshot/2.jpg" class="img-zoom">
+                                <img src="assets/images/screenshot/2.jpg" alt="Dossier patient" class="img-fluid mx-auto d-block">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="mt-3 screenshot_box bg-light p-3">
+                            <a href="images/screenshot/3.jpg" class="img-zoom">
+                                <img src="assets/images/screenshot/3.jpg" alt="Planning médical" class="img-fluid mx-auto d-block">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="mt-3 screenshot_box bg-light p-3">
+                            <a href="images/screenshot/4.jpg" class="img-zoom">
+                                <img src="assets/images/screenshot/4.jpg" alt="Facturation" class="img-fluid mx-auto d-block">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="mt-3 screenshot_box bg-light p-3">
+                            <a href="images/screenshot/5.jpg" class="img-zoom">
+                                <img src="assets/images/screenshot/5.jpg" alt="Rapports statistiques" class="img-fluid mx-auto d-block">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="mt-3 screenshot_box bg-light p-3">
+                            <a href="images/screenshot/6.jpg" class="img-zoom">
+                                <img src="assets/images/screenshot/6.jpg" alt="Gestion du personnel" class="img-fluid mx-auto d-block">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Screenshot -->
+
+        <!-- Start Client Logo-->
+        <section class="section bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section_title text-center">
+                            <div class="section_title_icon">
+                                <i class="mdi mdi-asterisk"></i>
+                            </div>
+                            <h3 class="mt-3 text-capitalize fw-bold">Ils nous font confiance au Bénin</h3>
+                            <p class="text-muted section_subtitle mx-auto">Des établissements de santé béninois de toutes tailles utilisent MediGest au quotidien.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="logo_img mt-3">
+                            <a href="javascript:void(0)">
+                                <h2 class="footer_logo mx-auto">MG</h2>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="logo_img mt-3">
+                            <a href="javascript:void(0)">
+                                <h2 class="footer_logo mx-auto">MG</h2>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="logo_img mt-3">
+                            <a href="javascript:void(0)">
+                                <h2 class="footer_logo mx-auto">MG</h2>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6">
+                        <div class="logo_img mt-3">
+                            <a href="javascript:void(0)">
+                                <h2 class="footer_logo mx-auto">MG</h2>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Client Logo-->
+
+        <!-- Start Client -->
+        <section class="section" id="client">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section_title text-center">
+                            <div class="section_title_icon">
+                                <i class="mdi mdi-message-text"></i>
+                            </div>
+                            <h3 class="mt-3 text-capitalize fw-bold">Témoignages</h3>
+                            <p class="text-muted section_subtitle mx-auto">Découvrez ce que nos clients béninois disent de leur expérience avec MediGest.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div id="owl-demo" class="owl-carousel">
+                        <div class="testi_boxes mt-3 bg-white">
+                            <div class="bus_testi_icon">
+                                <i class="mdi mdi-format-quote-open"></i>
+                            </div>
+                            <div class="mt-3">
+                                <p class="client_review text-muted">"MediGest a révolutionné notre gestion quotidienne au CNHU de Cotonou. L'interface est intuitive et le support réactif. Gain de temps considérable !"</p>
+                                <p class="client_name mb-0 mt-3 fw-bold">Dr. Martin Adéoti</p>
+                                <p class="text-muted client_user mb-1">- CNHU Cotonou</p>
+                                <p class="mb-0 text-muted client_star">
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="testi_boxes mt-3 bg-white">
+                            <div class="bus_testi_icon">
+                                <i class="mdi mdi-format-quote-open"></i>
+                            </div>
+                            <div class="mt-3">
+                                <p class="client_review text-muted">"La transition vers MediGest s'est faite en douceur. L'équipe de formation était excellente. Notre productivité a augmenté de 40% à la Clinique La Croix de Parakou."</p>
+                                <p class="client_name mb-0 mt-3 fw-bold">Mme Sophie Adjinacou</p>
+                                <p class="text-muted client_user mb-1">- Clinique La Croix, Parakou</p>
+                                <p class="mb-0 text-muted client_star">
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star-half text-custom"></i>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="testi_boxes mt-3 bg-white">
+                            <div class="bus_testi_icon">
+                                <i class="mdi mdi-format-quote-open"></i>
+                            </div>
+                            <div class="mt-3">
+                                <p class="client_review text-muted">"La gestion des dossiers patients est maintenant fluide et sécurisée à l'Hôpital Saint Jean de Dieu de Tanguiéta. Les médecins et le personnel administratif sont ravis."</p>
+                                <p class="client_name mb-0 mt-3 fw-bold">Dr. Pierre Zannou</p>
+                                <p class="text-muted client_user mb-1">- Hôpital Saint Jean de Dieu, Tanguiéta</p>
+                                <p class="mb-0 text-muted client_star">
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                    <i class="mdi mdi-star text-custom"></i>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Client -->
+
+        <!-- Start Price -->
+        <section class="section bg-light" id="price">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section_title text-center">
+                            <div class="section_title_icon">
+                                <i class="mdi mdi-creation"></i>
+                            </div>
+                            <h3 class="mt-3 text-capitalize fw-bold">Nos Formules</h3>
+                            <p class="text-muted section_subtitle mx-auto">Des solutions adaptées à tous les types d'établissements de santé béninois.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="price_box rounded bg-white mt-3">
+                            <div class="price_name">
+                                <p class="mb-0 fw-bold text-uppercase text-white">Clinique</p>
+                            </div>
+                            <div class="plan_price pb-4 mt-4">
+                                <h1 class="fw-bold">FCFA 150.000<sub class="text-muted">/mois</sub></h1>
+                                <p class="text-muted mb-0">Jusqu'à 20 lits</p>
+                            </div>
+                            <div class="price_features text-left mt-4 text-muted">
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Gestion jusqu'à 5 000 patients</p>
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Support technique inclus</p>
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Formation initiale</p>
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Mises à jour gratuites</p>
+                            </div>
+                            <div class="mt-4 text-end">
+                                <a href="javascript:void(0)" class="btn btn-gradient btn-rounded text-white">Essai Gratuit</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="price_box active rounded bg-white mt-3">
+                            <div class="lable">
+                                <h6 class="best mb-0 text-uppercase">Populaire</h6>
+                            </div>
+                            <div class="price_name">
+                                <p class="mb-0 fw-bold text-uppercase text-white">Hôpital</p>
+                            </div>
+                            <div class="plan_price pb-4 mt-4">
+                                <h1 class="fw-bold">FCFA 350.000<sub class="text-muted">/mois</sub></h1>
+                                <p class="text-muted mb-0">Jusqu'à 100 lits</p>
+                            </div>
+                            <div class="price_features text-left mt-4 text-muted">
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Gestion illimitée de patients</p>
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Support prioritaire 24/7</p>
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Formation complète</p>
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> API et intégrations</p>
+                            </div>
+                            <div class="mt-4 text-end">
+                                <a href="javascript:void(0)" class="btn btn-gradient btn-rounded text-white">Essai Gratuit</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="price_box rounded bg-white mt-3">
+                            <div class="price_name">
+                                <p class="mb-0 fw-bold text-uppercase text-white">Groupe</p>
+                            </div>
+                            <div class="plan_price pb-4 mt-4">
+                                <h1 class="fw-bold">FCFA 600.000<sub class="text-muted">/mois</sub></h1>
+                                <p class="text-muted mb-0">Multi-établissements</p>
+                            </div>
+                            <div class="price_features text-left mt-4 text-muted">
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Gestion centralisée</p>
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Support dédié</p>
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Personnalisation avancée</p>
+                                <p><i class="mdi mdi-adjust text-custom me-1"></i> Rapports consolidés</p>
+                            </div>
+                            <div class="mt-4 text-end">
+                                <a href="javascript:void(0)" class="btn btn-gradient btn-rounded text-white">Essai Gratuit</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Price -->
+
+        <!-- Start Subcribe -->
+        <section class="section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section_title text-center">
+                            <div class="section_title_icon">
+                                <i class="mdi mdi-progress-download"></i>
+                            </div>
+                            <h3 class="mt-3 text-capitalize fw-bold">Restez Informé</h3>
+                            <p class="text-muted section_subtitle mx-auto">Recevez nos actualités et les dernières fonctionnalités de MediGest Bénin.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-lg-12">
+                        <div class="text-center subcribe-newslatter mt-3">
+                            <form class="mx-auto position-relative">
+                                <input type="text" placeholder="Votre email" required>
+                                <button type="submit" class="btn btn-gradient">S'abonner</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Subcribe -->
+
+        <!-- Start Contact -->
+        <section class="section bg-light" id="demo">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section_title text-center">
+                            <div class="section_title_icon">
+                                <i class="mdi mdi-monitor"></i>
+                            </div>
+                            <h3 class="mt-3 text-capitalize fw-bold">Demandez une Démonstration</h3>
+                            <p class="text-muted section_subtitle mx-auto">Nos experts vous présentent MediGest Bénin et répondent à toutes vos questions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-lg-12">
+                        <div class="mt-3 contact_form bg-gradient mx-auto">
+                            <div id="message"></div>
+                            <form method="post" action="assets/php/contact.php" name="contact-form" id="working_form">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-sm-12">
+                                        <div class="form-group mt-2">
+                                            <label class="text-white">Nom <span class="required-star">*</span></label>
+                                            <input name="name" id="name" type="text" class="form-control" placeholder="Votre nom..." required>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-12">
+                                        <div class="form-group mt-2">
+                                            <label class="text-white">Email <span class="required-star">*</span></label>
+                                            <input name="email" id="email" type="email" class="form-control" placeholder="Votre email..." required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-sm-12">
+                                        <div class="form-group mt-2">
+                                            <label class="text-white">Établissement <span class="required-star">*</span></label>
+                                            <input type="text" class="form-control" id="establishment" placeholder="Nom de votre établissement..." required>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-12">
+                                        <div class="form-group mt-2">
+                                            <label class="text-white">Téléphone <span class="required-star">*</span></label>
+                                            <input type="tel" class="form-control" id="phone" placeholder="Votre téléphone..." required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <div class="form-group mt-2">
+                                            <label class="text-white">Message <span class="required-star">*</span></label>
+                                            <textarea name="comments" id="comments" rows="4" class="form-control" placeholder="Vos besoins spécifiques..." required></textarea>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-12 mt-2 text-end">
+                                        <button type="submit" id="submit" name="send" class="submitBnt btn btn-custom">
+                                            <i class="mdi mdi-send me-2"></i>
+                                            Demander une Démo
+                                        </button>
+                                        <div id="simple-msg" class="mt-2 text-white"></div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Contact -->
+
+        <!-- Start Footer -->
+        <footer class="footer pt-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="text-center">
+                            <div class="footer_detail">
+                                <h2 class="footer_logo">MG</h2>
+                                <p class="footer_desc mx-auto mb-0 mt-3">Solution complète de gestion hospitalière adaptée aux besoins des établissements de santé béninois pour optimiser vos processus médicaux et améliorer la qualité des soins.</p>
+                                <div class="fot_div"></div>
+                                <div class="mt-4">
+                                    <p class="mb-0 copy-right"> <script>document.write(new Date().getFullYear())</script> &copy; MediGest Bénin. Tous droits réservés.</p>
+                                    <ul class="list-inline fot_social mt-3">
+                                        <li class="list-inline-item"><a href="javascript:void(0)" class="social-icon"><i class="mdi mdi-facebook"></i></a></li>
+                                        <li class="list-inline-item"><a href="javascript:void(0)" class="social-icon"><i class="mdi mdi-twitter"></i></a></li>
+                                        <li class="list-inline-item"><a href="javascript:void(0)" class="social-icon"><i class="mdi mdi-linkedin"></i></a></li>
+                                        <li class="list-inline-item"><a href="javascript:void(0)" class="social-icon"><i class="mdi mdi-youtube"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer -->
+
+        <!-- Back To Top -->    
+        <a href="#" class="back_top"> <i class="mdi mdi-chevron-up"> </i> </a>
+
+        <!-- Javascript -->
+        <script src="assets/js/jquery.min.js"></script>
+        <script src="assets/js/popper.min.js"></script>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/jquery.easing.min.js"></script>
+        <script src="assets/js/scrollspy.min.js"></script>
+
+        <!-- Owl Js -->
+        <script src="assets/js/owl.carousel.min.js"></script>
+        
+        <!-- MFP JS -->
+        <script src="assets/js/jquery.magnific-popup.min.js"></script>
+
+        <!-- CONTACT JS -->
+        <script src="assets/js/contact.js"></script>
+
+        <!-- Custom Js   -->
+        <script src="assets/js/custom.js"></script>  
+
+    </body>
+</html>

@@ -1,0 +1,37 @@
+// about.scss
+
+.about_boxes{
+    &.active {
+        border: 1px solid rgba($custom, 0.2);
+        background: rgba($custom, 0.02);
+    }
+    .about_icon i {
+        font-size: 32px;
+        background: $gradient;
+        height: 60px;
+        width: 60px;
+        line-height: 60px;
+        display: inline-block;
+        border-radius: $border-radius;
+        box-shadow: 6px -6px 0 0 rgba($custom, 0.18);
+        color: $white !important; // S'assurer que c'est bien blanc
+    }
+    .about_btn a {
+        border: 1px solid $custom;
+        border-radius: 50%;
+        font-size: 18px;
+        line-height: 48px;
+        height: 50px;
+        width: 50px;
+        display: inline-block;
+        border-color: $custom;
+        color: $custom !important;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: $custom;
+            color: $white !important; // Blanc au hover
+            transform: translateX(5px);
+        }
+    }
+}

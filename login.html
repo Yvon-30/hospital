@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="MediGest Bénin - Connexion à votre compte" />
+        <meta name="keywords" content="logiciel hospitalier Bénin, gestion hospitalière, connexion" />
+        <meta name="author" content="MediGest Bénin" />
+
+        <title>MediGest Bénin - Connexion</title>
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%231e90ff'>MG</text></svg>">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" type="text/css">
+        <link rel="stylesheet" href="assets/css/materialdesignicons.min.css" />
+        <link rel="stylesheet" href="assets/css/pe-icon-7.css">
+        <link rel="stylesheet" href="assets/css/style.css" />
+
+        <style>
+            .login-container {
+                background: rgba(255, 255, 255, 0.95);
+                backdrop-filter: blur(15px);
+                border-radius: 12px;
+                box-shadow: 10px -10px 0 4px rgba(30, 144, 255, 0.8);
+                border: 1px solid rgba(255, 255, 255, 0.2);
+            }
+            .form-control {
+                border: none;
+                border-radius: 3px;
+                font-size: 14px;
+                background-color: rgba(0, 0, 0, 0.05);
+                transition: all 0.3s ease;
+            }
+            .form-control:focus {
+                background-color: rgba(0, 0, 0, 0.08);
+                box-shadow: none;
+            }
+            .footer_logo {
+                color: #1e90ff;
+                font-weight: bold;
+                font-size: 2rem;
+                margin-bottom: 0;
+            }
+        </style>
+    </head>    
+	<body>
+
+        <section class="bg-gradient position-relative h-100vh">   
+            <div class="bg-overlay-home" style="background-image: url(assets/images/animation.png);"></div>         
+            <div class="home-table">
+                <div class="home-table-center">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-5">
+                                <div class="text-center">
+                                    <p class="mb-4 pb-3"><a href="index.html" class="text-white">Retour à l'accueil <i class="mdi mdi-home"></i></a></p>
+                                </div>
+                                
+                                <div class="login-container p-4">
+                                    <h2 class="footer_logo mx-auto text-center">MG BENIN</h2>
+                                    <h5 class="fw-normal mt-3 mx-auto text-center text-dark">Logiciel de Gestion Hospitalière Bénin</h5>
+                                    
+                                    <form>
+                                        <div class="col-lg-12 mt-3">
+                                            <label class="text-dark">Email</label>
+                                            <input type="email" class="form-control trial-input" placeholder="Votre adresse email" required>
+                                        </div>
+                                        <div class="col-lg-12 mt-3">
+                                            <label class="text-dark">Mot de passe</label>
+                                            <input type="password" class="form-control trial-input" placeholder="Votre mot de passe" required>
+                                        </div>
+                                        <div class="col-lg-12 mt-3">
+                                            <div class="form-check">
+                                                <input type="checkbox" class="form-check-input" id="customCheck1">
+                                                <label class="form-check-label text-dark" for="customCheck1">Se souvenir de moi</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-12">
+                                            <button class="btn btn-custom w-100 mt-3">Se connecter</button>
+                                        </div>
+                                        <div>
+                                            <p class="mb-0 text-center mt-3"><a href="forgot.html" class="text-custom fw-bold">Mot de passe oublié ?</a></p>
+                                        </div>
+                                    </form>
+                                </div>
+                                
+                                <div class="text-center mt-4">
+                                    <p><small class="text-white me-2">Vous n'avez pas de compte ?</small> <a href="signup.html" class="text-white fw-bold">Créer un compte</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script src="assets/js/jquery.min.js"></script>
+        <script src="assets/js/popper.min.js"></script>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>

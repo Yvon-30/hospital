@@ -1,0 +1,152 @@
+// navbar.scss
+
+.custom-nav {
+    padding: 22px 0px;
+    width: 100%;
+    border-radius: 0px;
+    z-index: 999;
+    margin-bottom: 0px;
+    transition: all 0.3s ease-in-out;
+    background-color: transparent;
+    
+    .logo {
+        .logo-light {
+            display: inline-block;
+        }
+        .logo-dark {
+            display: none;
+        }
+    }
+    
+    .navbar-nav {
+        li a {
+            color: $white;
+            font-size: 16px;
+            background-color: transparent !important;
+            padding: 7px 0 !important;
+            position: relative;
+            margin: 0 12px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            
+            i {
+                margin-right: 5px;
+                color: $white !important; // Icônes de menu en blanc
+            }
+        }
+        
+        li {
+            &.active a,
+            &:hover a,
+            &:active a {
+                color: rgba($white, 0.9);
+                
+                i {
+                    color: rgba($white, 0.9) !important; // Icônes au hover
+                }
+            }
+        }
+    }
+    
+    .navbar-toggler {
+        font-size: 28px;
+        margin-top: 2px;
+        margin-bottom: 0px;
+        color: $white;
+        border: none;
+    }
+    
+    .navbar-brand.logo img {
+        height: 28px;
+    }
+    
+    .sign_btn {
+        background-color: rgba($white, 0.15);
+        color: $white;
+        border: none;
+        border-radius: $border-radius;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background-color: rgba($white, 0.25);
+        }
+    }
+    
+    .log_btn {
+        background-color: transparent;
+        color: $white;
+        border: 1px solid rgba($white, 0.3);
+        border-radius: $border-radius;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background-color: rgba($white, 0.1);
+        }
+    }
+}
+
+.custom-nav.stickyadd {
+    background-color: $white;
+    padding: 16px 0;
+    box-shadow: $box-shadow;
+    
+    .navbar-nav {
+        li a {
+            color: $dark;
+            
+            i {
+                color: $custom !important; // Icônes en bleu sur fond blanc
+            }
+            
+            &:hover {
+                color: $custom;
+                
+                i {
+                    color: $custom !important; // Icônes restent en bleu au hover
+                }
+            }
+        }
+        
+        li {
+            &.active a {
+                color: $custom;
+                
+                i {
+                    color: $custom !important;
+                }
+            }
+        }
+    }
+    
+    .logo {
+        .logo-dark {
+            display: inline-block;
+        }
+        .logo-light {
+            display: none;
+        }
+    }
+    
+    .navbar-toggler {
+        color: $dark;
+    }
+    
+    .sign_btn {
+        background-color: $gradient;
+        color: $white;
+        
+        &:hover {
+            background: $gradient-hover;
+        }
+    }
+    
+    .log_btn {
+        color: $dark;
+        border-color: $custom;
+        
+        &:hover {
+            background-color: $custom;
+            color: $white;
+        }
+    }
+}
